@@ -28,3 +28,21 @@ int main() {
     printf("Sum = %d\n", add(x, y));
     return 0;
 }
+int main() {
+    int choice;
+    printf("Menu:\n1. Greet User\n2. Calculator\n");
+    printf("Enter choice: ");
+    scanf("%d", &choice);
+
+    if (choice == 1) {
+        greetUser();
+    } else if (choice == 2) {
+        int x, y;
+        printf("Enter two numbers: ");
+        scanf("%d %d", &x, &y);
+        printf("Sum = %d\n", add(x, y));
+    } else {
+        printf("Invalid choice\n");
+    }
+    return 0;
+}
